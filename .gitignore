@@ -1,0 +1,9 @@
+venv/
+venv312/
+tfenv/
+.vscode/
+Plant_Disease_Dataset/
+__pycache__/
+*.pyc
+trained_model.keras
+hi
